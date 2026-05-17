@@ -1,0 +1,8 @@
+{
+    "name": "Analytics",
+    "version": "1.0.0",
+    "description": "Visitor analytics and tracking similar to Google Analytics. Tracks page views, sessions, referrers, browsers, countries, and provides a dashboard with charts.",
+    "author": "Routsy",
+    "requires": [],
+    "class": "RoutsyAnalyticsPlugin"
+}
